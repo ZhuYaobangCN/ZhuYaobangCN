@@ -1,0 +1,70 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    # Run daily at 02:00 UTC+8 (18:00 UTC)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-assets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Generate dark profile summary cards (tokyonight)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: "Asia/Shanghai"
+          THEME: "tokyonight"
+          ANIMATION: "load"
+          AUTO_PUSH: false
+
+      - name: Stage dark summary cards
+        run: |
+          mkdir -p dist/cards/dark
+          cp -r profile-summary-card-output/tokyonight/. dist/cards/dark/
+
+      - name: Generate light profile summary cards (github)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: "Asia/Shanghai"
+          THEME: "github"
+          ANIMATION: "load"
+          AUTO_PUSH: false
+
+      - name: Stage light summary cards
+        run: |
+          mkdir -p dist/cards/light
+          cp -r profile-summary-card-output/github/. dist/cards/light/
+
+      - name: Publish assets to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
