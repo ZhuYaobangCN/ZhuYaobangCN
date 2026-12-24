@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B82F6,100:06B6D4&height=190&section=header&text=Zhu%20Yaobang%20%C2%B7%20EterMory&fontSize=42&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=ICPC%20Medalist%20%C2%B7%20Desktop%20%26%20Embedded%20Systems%20%C2%B7%20AI%20%26%20IoT%20Builder&descAlignY=62&descSize=16" width="100%" alt="Zhu Yaobang · EterMory Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B82F6,100:06B6D4&height=190&section=header&text=Zhu%20Yaobang%20%C2%B7%20EterMory&fontSize=42&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=ICPC%20Medalist%20%C2%B7%20Full-Stack%20%C2%B7%20Desktop%20%C2%B7%20Embedded%20%C2%B7%20IoT&descAlignY=62&descSize=16" width="100%" alt="Zhu Yaobang · EterMory Banner" />
 
 <!-- Dynamic Typing SVG -->
 <a href="https://github.com/ZhuYaobangCN">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Hi+there!+I'm+Zhu+Yaobang+(EterMory)+%F0%9F%91%8B;Fujian+Business+University+%C2%B7+Algorithm+%26+Systems+Developer;2026+ICPC+Xi'an+Invitational+Silver+%26+Regional+Bronze+Medalist;Building+.NET+10+Desktop+Tools,+STM32%2FUWB+Firmware+%26+AI%2FIoT+Hubs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=780&lines=Hi+there!+I'm+Zhu+Yaobang+(EterMory)+%F0%9F%91%8B;Fujian+Business+University+%C2%B7+Algorithm+%2F+Systems+Developer;2026+ICPC+Xi'an+Invitational+Silver+%2F+Regional+Bronze+Medalist;Java+%C2%B7+Python+%C2%B7+Lua+%C2%B7+C%2FC%2B%2B+%C2%B7+C%23+%C2%B7+Vue+%C2%B7+Spring+Boot+%C2%B7+STM32+%C2%B7+RP+Pico" alt="Typing SVG" />
 </a>
 
 <!-- Profile & Contact Badges -->
@@ -29,26 +29,38 @@
 
 - 🎓 就读于 **福建商学院（Fujian Business University）**，热爱算法竞赛与软硬件结合的工程实践。
 - 🏆 **ICPC 竞赛选手**：荣获 **2026 ICPC 全国邀请赛（陕西 / 西安）银奖** 与 **2026 ICPC 亚洲区域赛（西安站）铜奖**。
-- 💻 **工程方向**：专注于 **Windows 桌面效率工具（.NET 10 / WPF）**、**嵌入式测距与室内定位（STM32 / DW1000 UWB）** 以及 **AI Agent 运维与物联网中枢（Python / AstrBot / IoT）**。
+- 💻 **工程方向**：覆盖 **Web 全栈开发（Vue / Spring Boot / MySQL / Redis）**、**Windows 桌面工具（.NET 10 / WPF）**、**嵌入式与硬件开发（STM32 / Raspberry Pi Pico / Arduino / DW1000 UWB）** 以及 **AI Agent 运维与物联网中枢（Python / Lua / AstrBot / IoT）**。
 - 🌱 持续打磨实用、开源、文档完善的工程作品，欢迎交流与指正。
 - 📫 联系我：[etermory@foxmail.com](mailto:etermory@foxmail.com)
 
 ---
 
-## 🛠️ Tech Stack · 技术栈
+## 🛠️ Tech Stack · 语言与技术栈
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,py,cs,java,dotnet,sqlite,powershell,linux,docker,arduino,cmake,git,github,vscode,visualstudio&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,py,cs,java,dotnet,sqlite,powershell,linux,docker,arduino,cmake,git,github,vscode,visualstudio&perline=8&theme=light" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,cs,java,dotnet,sqlite,powershell,linux,docker,arduino,cmake,git,github,vscode,visualstudio&perline=8&theme=dark" alt="Tech Stack Icons" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,py,lua,c,cpp,cs,vue,spring,dotnet,mysql,redis,sqlite,raspberrypi,arduino,linux,docker,cmake,powershell,git,github,vscode,visualstudio&perline=11&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,py,lua,c,cpp,cs,vue,spring,dotnet,mysql,redis,sqlite,raspberrypi,arduino,linux,docker,cmake,powershell,git,github,vscode,visualstudio&perline=11&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,py,lua,c,cpp,cs,vue,spring,dotnet,mysql,redis,sqlite,raspberrypi,arduino,linux,docker,cmake,powershell,git,github,vscode,visualstudio&perline=11&theme=dark" alt="Tech Stack Icons" />
 </picture>
 
 <br /><br />
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/WPF%20%2F%20Win11-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="WPF / Win11" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Raspberry%20Pi%20Pico-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi Pico" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/STM32F1-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32F1" />
   <img src="https://img.shields.io/badge/DW1000%20UWB-0EA5E9?style=flat-square&logo=serverless&logoColor=white" alt="DW1000 UWB" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
